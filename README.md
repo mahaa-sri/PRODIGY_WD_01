@@ -1,8 +1,8 @@
-Rsponsive Landing Page
+# Rsponsive Landing Page
 
 A modern and responsive landing page developed using HTML, CSS, and JavaScript.
 
- Features
+# Features
 
 * Fixed Navigation Bar
 * Hover Effects on Menu Items
@@ -14,17 +14,17 @@ A modern and responsive landing page developed using HTML, CSS, and JavaScript.
 * Interactive Gallery
 * Contact Form
 
- Technologies Used
+ # Technologies Used
 
 * HTML5
 * CSS3
 * JavaScript
 
- Author
+# Author
 
 Mahaa Sri
 
-Live demo:
+# Live demo:
 
 * GitHub Repository:
 https://github.com/mahaa-sri/PRODIGY_WD_01
